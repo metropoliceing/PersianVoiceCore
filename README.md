@@ -26,3 +26,8 @@ units or semantic equivalence. Equal digit strings alone cannot authorize an act
 The 16 original synthetic pairs in tests/fixtures/transcripts.json contain
 [reference, candidate, expected numbers_match, word edits, reference word count].
 These test scoring logic only. No audio or speech model was evaluated.
+
+## Persian acoustic baseline
+
+See [PCVC evaluation](docs/pcvc-fa.md) for a single-speaker, six-class vowel
+experiment on 138 recorded syllables. This is not continuous speech recognition.
